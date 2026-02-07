@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day! 💝</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Floating Hearts Animation -->
+        <div class="hearts">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <!-- NEW: Envelope Introduction Screen -->
+        <div class="envelope-screen" id="envelopeScreen">
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap" id="envelopeFlap"></div>
+                    <div class="envelope-body"></div>
+                    <div class="envelope-heart">💖</div>
+                </div>
+                <p class="envelope-instruction">Click the envelope to open 💌</p>
+            </div>
+            
+            <!-- Letter that slides out from envelope -->
+            <div class="letter hidden" id="letter">
+                <div class="letter-content">
+                    <h2>My Dearest Mommy,</h2>
+                    <p>
+                 This is my first time making a website for something romantic like this,<br>
+especially for you! Haha I finally used my IT skills for love😅<br><br>
+
+Every animation, every word, every heart...<br>
+is filled with my love for you. 💕<br><br>
+
+I hope you like it, Mommy!<br>
+This is my way of showing you how special you are to me.<br><br>
+
+With all my love,<br>
+<span style="font-style: italic; color: #c2185b;">Your Daddy 💖</span>
+                    </p>
+                    <button class="btn-continue" id="continueBtn">
+                        Continue to Your Surprise ✨
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Welcome Screen -->
+        <div class="welcome-screen hidden" id="welcomeScreen">
+            <h1 class="fade-in">Pre - Happy Valentine's Day Mommyy</h1>
+            <h2 class="fade-in-delay">iloveyouuu
+            </h2>
+            <p class="message fade-in-delay-2">
+                NAA KOY SURPRISE NIMOOO<br>
+                TARA LETS GOO MOMMYYY 💖
+            </p>
+            <div class="button-container fade-in-delay-3">
+                <button class="btn-start" id="startBtn">
+                    Yes! Let's Go! ✨
+                </button>
+                <button class="btn-no" id="noBtn">
+                    No 😢
+                </button>
+            </div>
+        </div>
+
+        <!-- Transition Animation Screen -->
+        <div class="transition-screen hidden" id="transitionScreen">
+            <div class="heart-burst">
+                <div class="big-heart">💖</div>
+            </div>
+            <p class="transition-text">Get ready for the Magic Mommyy...</p>
+        </div>
+
+        <!-- Memory Lane Screen 1 - First Meet (with photo) -->
+        <div class="memory-screen hidden" id="memoryScreen1">
+            <div class="memory-content">
+                <h2 class="memory-title">Do you remember... 💕</h2>
+                <div class="memory-photo-container">
+                    <img src="images/cuouple.jpg" alt="Our First Meet" class="memory-photo">
+                    <div class="photo-frame"></div>
+                </div>
+                <div class="memory-text">
+                    <h3>Our First Meet</h3>
+                    <p>
+                       That day wasn't planned, but it became one of my favorites. The moment we were together, everything else disappeared—it was just us.
+The drive to Balamban, our conversations, the way we laughed—grabe, the chemistry was undeniable. We didn't need anyone else. Just you and me, completely focused on each other, and it felt so natural, so right.
+Yeah, I was hubog haha, but I remember everything clearly. Your smile, your laugh, the way you made me feel—pure happiness.<br>
+                        That day showed me that the best moments happen when two people just let themselves be present. And you made me so incredibly happy.
+Gwapa kaayo ka, and that day? Unforgettable. 💕<br>
+                    </p>
+                </div>
+                <button class="btn-next" id="nextMemory1">
+                    Continue 💖
+                </button>
+            </div>
+        </div>
+
+        <!-- Memory Lane Screen 2 - Sweet Words with 4 Photos -->
+        <div class="memory-screen hidden" id="memoryScreen2">
+            <div class="memory-content">
+                <h2 class="memory-title">Our Beautiful Moments Together 💝</h2>
+                
+                <!-- 4 Photo Grid -->
+                <div class="photo-grid">
+                    <div class="photo-item">
+                        <img src="images/vallen1.jpg" alt="Memory 1" class="grid-photo">
+                        <p class="photo-caption">Soft Day Kato Not feeling well ka hehe</p>
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/valen2.jpg" alt="Memory 2" class="grid-photo">
+                        <p class="photo-caption">Kape With First Tiktok Nato</p>
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/vallen4.jpg" alt="Memory 3" class="grid-photo">
+                        <p class="photo-caption">visit with my father's grave</p>
+                    </div>
+                    <div class="photo-item">
+                        <img src="images/vallen3.jpg" alt="Memory 4" class="grid-photo">
+                        <p class="photo-caption">1st cebu with you and ofcourse ga play ug arcade haha</p>
+                    </div>
+                </div>
+
+                <div class="memory-text-medium">
+                    <p class="quote-text">
+                     From the moment we followed each other, everything changed.<br>
+What started as unexpected has become the most beautiful part of my life.<br><br>
+You're not just my partner—<br>
+You're my best friend, my comfort, my safe place.<br>
+Every moment with you feels like home.<br><br>
+Thank you for choosing me, for staying,<br>
+For making every day brighter just by being you.<br><br>
+I'm so grateful we took that chance on us. 💕
+                    </p>
+                </div>
+                <button class="btn-next" id="nextMemory2">
+                    Continue 💖
+                </button>
+            </div>
+        </div>
+
+        <!-- Memory Lane Screen 3 - Final Message -->
+        <div class="memory-screen hidden" id="memoryScreen3">
+            <div class="memory-content">
+                <h2 class="memory-title">This Valentine's Day... 🌹</h2>
+                <div class="memory-text-large">
+                    <p class="quote-text">
+                        I want to create more beautiful memories with you.<br><br>
+                        
+                        I want to see your smile,<br>
+                        hear your laughter,<br>
+                        and hold your hand.<br><br>
+                        
+                        So Mommyy...<br>
+                        Let me take you on a special date! 💕<br><br>
+                        
+                        <span style="font-size: 1.2em; color: #c2185b;">
+                            Where would you like to go? 🥰
+                        </span>
+                    </p>
+                </div>
+                <button class="btn-next" id="nextMemory3">
+                    Let's Choose! ✨
+                </button>
+            </div>
+        </div>
+
+        <!-- Choice Screen (Hidden initially) -->
+        <div class="choice-screen hidden" id="choiceScreen">
+            <h2 class="choice-title">Where would you like to go?</h2>
+            <p class="choice-subtitle">Pick your favorite date idea! 💝 </p>
+            <p class="choice-subtitle">sorry mommy hehe within toledo rajud ang naas mga choices hehe.</p>
+            
+            <div class="single-choice-container">
+                <!-- Beach Choice -->
+                <div class="choice-card active" data-choice="beach" data-index="0">
+                    <div class="choice-image">
+                        <img src="images/tymo.jpg" alt="Beach">
+                    </div>
+                    <h3>TYMO</h3>
+                </div>
+
+                <!-- Restaurant Choice -->
+                <div class="choice-card" data-choice="restaurant" data-index="1">
+                    <div class="choice-image">
+                        <img src="images/baboo.jpg"alt="Restaurant">
+                    </div>
+                    <h3>BABOOO</h3>
+                </div>
+
+                <!-- Picnic Choice -->
+                <div class="choice-card" data-choice="picnic" data-index="2">
+                    <div class="choice-image">
+                        <img src="images/bbq.jpg" alt="Picnic">
+                    </div>
+                    <h3>BBQ Party 🍖</h3>
+                </div>
+
+                <!-- Movie Choice -->
+                <div class="choice-card" data-choice="movie" data-index="3">
+                    <div class="choice-image">
+                        <img src="images/lagkaw.jpg" alt="Movie">
+                    </div>
+                    <h3>LAGKAW</h3>
+                </div>
+                <!-- Stargazing Choice -->
+                <div class="choice-card" data-choice="stargazing" data-index="4">
+                    <div class="choice-image">
+                        <img src="images/acapulco.jpg" alt="Stargazing">
+                    </div>
+                    <h3>acapulco</h3>
+                </div>
+
+                <!-- Coffee Shop Choice -->
+                <div class="choice-card" data-choice="coffee" data-index="5">
+                    <div class="choice-image">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop" alt="Coffee Shop">
+                    </div>
+                    <h3>Cozy Coffee Date ☕</h3>
+                </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <div class="navigation-arrows">
+                <button class="nav-arrow prev-arrow" id="prevChoice">
+                    <span>←</span>
+                </button>
+                <div class="choice-indicator">
+                    <span class="current-choice">1</span> / <span class="total-choices">6</span>
+                </div>
+                <button class="nav-arrow next-arrow" id="nextChoice">
+                    <span>→</span>
+                </button>
+            </div>
+
+            <button class="btn-choose" id="chooseBtn">Choose This! 💕</button>
+        </div>
+
+        <!-- Result Screen (Hidden initially) -->
+        <div class="result-screen hidden" id="resultScreen">
+            <div class="result-content">
+                <h2 class="result-title">Perfect choice! Please send a screenshot of the selected places.</h2>
+                <div class="result-message" id="resultMessage"></div>
+                <button class="btn-back" id="backBtn">Choose Another 🔄</button>
+            </div>
+        </div>
+    </div>
+<audio id="envelopeSound" preload="auto">
+    <source src="sound/iloveyouutoomuch.mp3" type="audio/mpeg">
+</audio>
+    <script src="script.js"></script>
+</body>
+</html>
